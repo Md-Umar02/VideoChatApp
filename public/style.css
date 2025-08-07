@@ -1,0 +1,10 @@
+video {
+    width: 45%;
+    margin: 10px;
+    border: 2px solid #333;
+    border-radius: 8px;
+}
+body {
+    text-align: center;
+    font-family: Arial;
+}
